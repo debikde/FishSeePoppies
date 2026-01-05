@@ -9,9 +9,9 @@ import time
 import threading
 from diffusers import StableDiffusionPipeline
 import requests
-from dotenv import load_dotenv
-load_dotenv()
-API_KEY = os.getenv("OPENROUTER_API_KEY")
+
+
+API_KEY = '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'
 API_URL = 'https://openrouter.ai/api/v1/chat/completions'
 TEXT_PROMT = "The image should depict an underwater scene where a fish is curiously observing a magical, glowing projection of a poppy flower. The poppy should appear vibrant and slightly surreal, with delicate red petals that emit a soft, bioluminescent glow, resembling the way light filters through water. The center of the flower should be a deep black, fading into a golden hue, mimicking the real-life details of a poppy but in a way that makes sense in an aquatic environment."
 
